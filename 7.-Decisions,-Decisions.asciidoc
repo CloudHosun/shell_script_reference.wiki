@@ -1,10 +1,9 @@
 
-if command, 
+if command,
 then
     command
     command
     ,,,,
-
 fi
 
   : 여기서 command는 실행되고 종료 상태를 확인한다. 종료 상태가 0이면 then과 fi사이에 오는 커멘드가 실행된다. 
