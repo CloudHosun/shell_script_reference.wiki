@@ -12,3 +12,22 @@ fi
  종료상태 
   : 관례상 종료 상태 0은 프로그램이 성공했음을 나타내고, 
     0 이 아닌 종료 상태는 실패했음을 나타내며 해당 겂마다 다양한 종류의 실패를 나타낸다.
+
+ $?변수
+ : 셀 변수 $?는 자동으로 셀에 의해 실행된 마지막 커멘드의 종료 상태를 자동 설정된다.
+   당연히 echo를 사용해 터미널에서 값을 표시할 수 있다.
+
+ test 커멘드
+  : test expression
+    여기서 expression은 테스트할 조건을 나타낸다. test는 expression을 평가하고 결과가 true이면 종료 상태를, 
+    0으로 리턴하고 결과가 false이면 종료 상태를 리턴한다.
+       -n STRING
+              the length of STRING is nonzero
+              STRING equivalent to -n STRING
+       -n 연산자는 다음에 오는 매개변수가 널이 아니면 종료 상태를 0으로 리턴한다.
+       -z STRING
+              the length of STRING is zero
+       -z 연산자는 매개변수의 길이가 0인지 여부를 확인하는 테스트로 생각할 수 있다.
+
+  
+       
